@@ -38,32 +38,37 @@ header {
     border-bottom: 1px solid rgb(2, 14, 2);
     background-color:#F6F2E7;
     height: 80px;
-    padding: 0 5;
+    padding: 0 8px;
 }
 .logo {
-  display: flex;                 /* met le logo et le texte côte à côte */
+  display: flex;                 
   align-items: flex-start;
   gap:10px;
   padding:10px;
-  border-bottom: 1px solid green; /* la ligne sous l'en-tête */
+  border-bottom: 1px solid green; 
 }
 
 .logo-text {
   font-size: 2rem;
   font-style: italic;
   font-weight: 800;
-  color:rgb(21, 33, 3);
+  color:#DCEF75;
   line-height: 1.1;
+  background: #173D2D;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  font-family: DM Serif Display;
 }
 
 .logo small{
     display:flex;
     margin-top: 3px;
-    font-size:19px;
-    letter-spacing: 0.5em;
+    font-size:20px;
+    letter-spacing: .25em;
     font: bold;
+    font-family: DM Serif Display;
 }
-
 nav {
     display: flex;
     gap:30px;
@@ -76,4 +81,12 @@ nav a {
 }
 nav a:hover {
     color: #173D2D;
+}
+.bouton-menu {
+    padding: 12px 18px;
+    color: white;
+    background: #173D2D;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
 }
