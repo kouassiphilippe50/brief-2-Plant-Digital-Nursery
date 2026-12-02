@@ -23,7 +23,7 @@ h1, h1 em{
 }
 
 .sur-titre{
-    color:orange;
+    color:#D66B43;
     font-size: 11px;
     font-weight:700;
     letter-spacing:2em;
@@ -36,24 +36,44 @@ header {
     position:sticky;
     top:0;
     border-bottom: 1px solid rgb(2, 14, 2);
-    background-color: bisque;
+    background-color:#F6F2E7;
     height: 80px;
     padding: 0 5;
 }
-
 .logo {
-    display:flex;
-    align-items: center;
-    gap:10px;
-    color:rgb(33, 30, 30);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 70;
+  display: flex;                 /* met le logo et le texte côte à côte */
+  align-items: flex-start;
+  gap:10px;
+  padding:10px;
+  border-bottom: 1px solid green; /* la ligne sous l'en-tête */
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-style: italic;
+  font-weight: 800;
+  color:rgb(21, 33, 3);
+  line-height: 1.1;
 }
 
 .logo small{
     display:flex;
     margin-top: 3px;
-    font-size:9px;
-    letter-spacing: 25em;
+    font-size:19px;
+    letter-spacing: 0.5em;
+    font: bold;
+}
+
+nav {
+    display: flex;
+    gap:30px;
+}
+nav a {
+    color:#173D2D;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+nav a:hover {
+    color: #173D2D;
 }
