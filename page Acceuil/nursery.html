@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr">
+    <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plant Digital Nursery</title>
+    <link rel="stylesheet" href="nursery.css">
+    </head>
 
     <body>
-        <header id="menu">
-                <span class="logo-feuille">P</span>
-                <span class="logo_text">PLANT DIGITAL <small>NURSERY</small></span>
+        <header id="menu" >
+                <span class="logo">P</span>
+                <span class="logo-text">PLANT DIGITAL<small>NURSERY</small></span>
             
                 <nav>
                     <a href="#accueil">Accueil</a>
+                    <a href="#galerie">Ma pépiniere</a>
                     <a href="#etapes">Étapes</a>
                     <a href="#repiquages">Répiquages</a>
                     <a href="#ressources">Ressources</a>
@@ -18,11 +22,11 @@
                 <a class="bouton-menu" href="#etapes">Commencer →</a>
         </header>
         <main>
-            <section id="accueil">
+            <section id="accueil" class="page-accueil">
                 <img src="Images/hero-mita.jpg" alt="un agriculteur culture la laitue">
                 <div class="filtre">
-                    <div class="hero-texte">
-                        <p class="sur titre">DU SEMIS A LA RECOLTE </p>
+                    <div class="page-texte">
+                        <p class="sur-titre">DU SEMIS A LA RECOLTE </p>
                         <h1>Plant Digital<br><em>Nursery</em></h1>
                         <p>Observez,Pratiquez.Faites grandir vos laitues</p>
                         <div class="actions">
@@ -33,7 +37,7 @@
                 </div>
             </section>
 
-            <section class="galerie">
+            <section id="galerie" class="galerie-video">
                 <div class="intro">
                     <p class="sur-titre">VOIR POUR APPRENDRE</p>
                     <h2>De la graine <br><em> au jeune plant</em></h2>
@@ -51,7 +55,7 @@
                 <figcaption>02 . Choisir les plants vigoureux</figcaption>
             </section>
 
-            <section id="etapes" class="section-etapes">
+            <section id="etapes" class="etapes" >
                 <div class="titre-etapes">
                     <h2>5 gestes pour réussir sa pépinière</h2>
                     <p>cliquez sur une image pour en savoir plus</p>
@@ -110,15 +114,17 @@
                 <a href="#accueil">Retour à l'accueil</a>
             </section>
 
-            <section id="ressources">
+            <section id="ressources" class="ressources">
                 <img src="Images/arton127061-fa126.jpg" alt="culture de laitue">
                 <div class="ressources-texte">
                     <p class="sur-titre">POUR CONTINUER</p>
                     <h2>Ressources Utiles</h2>
                     <a href="https://www.fao.org/plant-production-protection/fr" target="blank" rel="noreferrer">
                         FAO - Production végétale ↗</a>
-                    <a href="https://avrdc.org" target="blank" rel="noreferrer">World végétale center ↗</a>
-                    <a href="https://www.accessagriculture.org/fr" target="blank" rel="noreferrer">Access Agriculture ↗</a>
+                    <a href="https://avrdc.org" target="blank" rel="noreferrer">
+                        World végétale center ↗</a>
+                    <a href="https://www.accessagriculture.org/fr" target="blank" rel="noreferrer">
+                        Access Agriculture ↗</a>
                 </div>
             </section>
         </main>
